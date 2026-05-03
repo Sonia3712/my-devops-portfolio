@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonia Jalal – Software Engineering Student | DevOps Portfolio</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(to right, #a8edea, #fed6e3);
+      min-height: 100vh;
+      font-family: 'Segoe UI', 'Poppins', sans-serif;
+      color: #333;
+    }
+
+    /* Header Section */
+    .header {
+      background: #ffffff;
+      color: #4cd4b0;
+      text-align: center;
+      padding: 30px 20px;
+      border-bottom: 2px solid #4cd4b0;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+    }
+
+    .header p {
+      font-size: 1.2rem;
+      margin-top: 8px;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: #4cd4b0;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #3bb99b;
+    }
+
+    /* CV Button */
+    .cv-button {
+      background-color: #4cd4b0;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 10px;
+    }
+
+    .cv-button:hover {
+      background-color: #3bb99b;
+      color: #ffffff;
+    }
+
+    /* Sections */
+    .about, .skills, .projects, .contact {
+      padding: 40px 20px;
+      text-align: center;
+      background-color: rgba(255, 255, 255, 0.85);
+      margin: 20px auto;
+      width: 90%;
+      max-width: 1200px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+      color: #4cd4b0;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    /* Skills List */
+    .skills ul {
+      list-style-type: none;
+      padding: 0;
+      margin-top: 20px;
+    }
+
+    .skills li {
+      margin-bottom: 12px;
+      font-size: 18px;
+      font-weight: 500;
+      text-align: left;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Projects Grid */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    .project-card {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: left;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0px 12px 24px rgba(0,0,0,0.2);
+    }
+
+    .project-card h3 {
+      margin-top: 0;
+      color: #4cd4b0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.4rem;
+    }
+
+    .project-card h3 i {
+      font-size: 28px;
+      color: #4cd4b0;
+    }
+
+    .project-card p {
+      margin: 15px 0;
+      line-height: 1.5;
+      color: #555;
+    }
+
+    .project-links {
+      margin-top: 15px;
+    }
+
+    .project-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #4cd4b0;
+      color: white;
+      padding: 6px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background-color 0.2s;
+    }
+
+    .project-links a:hover {
+      background-color: #3bb99b;
+    }
+
+    /* Contact */
+    .contact p {
+      margin: 10px 0;
+    }
+
+    .contact p a {
+      color: #4cd4b0;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .contact p a:hover {
+      color: #3bb99b;
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: #ffffff;
+      color: #4cd4b0;
+      padding: 15px;
+      text-align: center;
+      margin-top: 30px;
+      font-weight: 600;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header h1 { font-size: 1.8rem; }
+      nav a { margin: 0 8px; font-size: 0.9rem; }
+      .project-card h3 { font-size: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <h1>Sonia Jalal</h1>
+  <p>Software Engineering Student | DevOps Enthusiast | Cloud & CI/CD</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="SONIA_JALAL_CV.pdf" download class="cv-button">Download CV</a>
+  </nav>
+</header>
+
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>I am a final-year Software Engineering student at FAST-NUCES, passionate about DevOps and cloud technologies. Through hands-on assignments and self-learning, I have built practical skills in containerization (Docker, Kubernetes), infrastructure as code (Terraform, Ansible), CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI/CD), and AWS cloud services. I am actively seeking a DevOps internship where I can apply automation, scalability, and reliability best practices in real-world environments.</p>
+</section>
+
+<section id="skills" class="skills">
+  <h2>Technical Skills</h2>
+  <ul>
+    <li><strong>Containerization:</strong> Docker, Docker Compose, Kubernetes (Deployments, HPA, PV/PVC)</li>
+    <li><strong>Infrastructure as Code:</strong> Terraform (modules, remote state), Ansible (playbooks), Packer</li>
+    <li><strong>CI/CD & Version Control:</strong> Git, GitHub, Jenkins, GitHub Actions, GitLab CI/CD</li>
+    <li><strong>Cloud:</strong> AWS (VPC, EC2, S3, ALB, ASG, CloudWatch, NAT Gateway), Vercel</li>
+    <li><strong>OS & Scripting:</strong> Linux (bash), Basic JavaScript/Node.js, Next.js</li>
+    <li><strong>Other:</strong> Appium, TestNG, Java (test automation)</li>
+  </ul>
+</section>
+
+<section id="projects" class="projects">
+  <h2>DevOps Projects</h2>
+  <div class="project-grid">
+
+    <!-- Project 1: Kubernetes -->
+    <div class="project-card">
+      <h3><i class="fab fa-docker"></i> Containerized App on Kubernetes</h3>
+      <p>Built multi-service app (frontend + backend + MongoDB) using Docker and Docker Compose. Deployed on Kubernetes with 3 replicas, Horizontal Pod Autoscaling (2–5 pods at 70% CPU), and Persistent Volume for database storage.</p>
+      <div class="project-links">
+        <a href="https://github.com/Sonia3712/https-github.com-Sonia3712-containerized-app-k8s.git" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
+      </div>
+    </div>
+
+    <!-- Project 2: Terraform AWS -->
+    <div class="project-card">
+      <h3><i class="fab fa-aws"></i> AWS Infrastructure with Terraform</h3>
+      <p>Provisioned custom VPC (public/private subnets, NAT Gateway), Auto Scaling Group with CloudWatch alarms (scale at 60% CPU), Application Load Balancer, and Packer-built AMI. Stored Terraform state remotely in S3 with DynamoDB locking.</p>
+      <div class="project-links">
+        <a href="https://github.com/Sonia3712/terraform-aws-infra.git" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
+      </div>
+    </div>
+
+    <!-- Project 3: Jenkins CI/CD on AWS EC2 (no Docker, direct deploy) – Replaces old GitHub Actions project -->
+    <div class="project-card">
+      <h3><i class="fab fa-jenkins"></i> Jenkins CI/CD for Next.js on AWS EC2</h3>
+      <p>Constructed a real-time CI/CD pipeline for a Next.js application triggered by GitHub Webhooks on every push. Configured Jenkins to pull code, build the app, and deploy directly to an AWS EC2 instance (without containers). End-to-end automation from code commit to live deployment.</p>
+      <div class="project-links">
+        <a href="https://github.com/Sonia3712/CICD-jenkins-aws.git" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
+      </div>
+    </div>
+
+    <!-- Project 4: Jenkins CI/CD on Vercel (kept as fourth) -->
+    <div class="project-card">
+      <h3><i class="fab fa-jenkins"></i> Jenkins CI/CD for Next.js on Vercel</h3>
+      <p>Built a CI/CD pipeline using Jenkins and GitHub Webhooks to automatically deploy a Next.js application to Vercel. Jenkins handles builds and triggers Vercel deployment on every push, enabling seamless hosting with a live preview URL.</p>
+      <div class="project-links">
+        <a href="https://github.com/Sonia3712/CI-CD-pipeline-auto-deploy-vercel.git" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: <a href="mailto:soniajalal222@gmail.com">soniajalal222@gmail.com</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/soniajalal/" target="_blank">My LinkedIn</a></p>
+  <p>GitHub: <a href="https://github.com/Sonia3712" target="_blank">My GitHub</a></p>
+</section>
+
+<footer>
+  <p>© 2026 Sonia Jalal. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
